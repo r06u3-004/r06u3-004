@@ -7,6 +7,7 @@ My profile combines expertise in **networks, systems, SOC operations, security a
 I am motivated to bring value to organizations by enhancing their security posture and contributing to innovative projects.
 
 **Portfolio:** [www.gregoire-bahomda.site](https://www.gregoire-bahomda.site/fr)
+**All articles, i write here:** [https://medium.com/@hubsaaron]
 
 ---
 
