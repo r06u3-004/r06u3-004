@@ -8,7 +8,7 @@ I am motivated to bring value to organizations by enhancing their security postu
 
 **Portfolio:** [www.gregoire-bahomda.site](https://www.gregoire-bahomda.site/fr)
 
-**All articles, I write here:** (https://medium.com/@hubsaaron)
+**All articles, I write here:** https://medium.com/@r06u3_sc
 
 ---
 
